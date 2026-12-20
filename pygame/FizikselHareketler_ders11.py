@@ -15,7 +15,7 @@ class RigidBody:
         self.rect = pygame.Rect(x,y, self.rect_size, self.rect_size)
         self.velocity_x = 0
         self.velocity_y = 0
-        self.g_value = 1
+        self.g_value = 0.16
         #self.velocity = (0, 0)
         self.jump_power = -15
         self.sekme_gucu = 0.6
